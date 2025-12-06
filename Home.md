@@ -13,16 +13,3 @@ the slide show. Finally, an XLS spreadsheet file is generated.
 3. flexishow inputs the XLS file and displays the images.
 
 The remainder of this wiki discusses trilliumshowfx. Use the Table of Contents to the right to jump to the information you are interested in.
-
-# Downloading and Installing
-
-# Running trilliumshowfx
-
-## Importing the CSV File
-
-## Title Slides and Sorting
-
-## Adding, Deleting, and Moving Entries
-
-## Generating the XLS File
-

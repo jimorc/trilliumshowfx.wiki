@@ -1,5 +1,3 @@
-[TOC]
-
 # Introduction
 Photography clubs often prepare slide shows for presentation to the club's members. My club,
 [Trillium Photographic Club](https://trilliumphotoclub.org/), run theme nights, special interest groups, and clinics (where submitted images
@@ -14,5 +12,17 @@ requested text, and if applicable, person title slides are added in front of eac
 the slide show. Finally, an XLS spreadsheet file is generated.
 3. flexishow inputs the XLS file and displays the images.
 
-The remainder of this wiki discusses trilliumshowfx.
+The remainder of this wiki discusses trilliumshowfx. Use the Table of Contents to the right to jump to the information you are interested in.
+
+# Downloading and Installing
+
+# Running trilliumshowfx
+
+## Importing the CSV File
+
+## Title Slides and Sorting
+
+## Adding, Deleting, and Moving Entries
+
+## Generating the XLS File
 

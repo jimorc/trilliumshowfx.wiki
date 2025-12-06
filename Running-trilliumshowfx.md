@@ -4,6 +4,6 @@
 
 ## Title Slides and Sorting
 
-## Adding, Deleting, and Moving Entries
+## Adding, Deleting, and Moving Slides
 
 ## Generating the XLS File

@@ -53,7 +53,7 @@ the program from the command line in order to save the log messages. In all case
 
 The command line is slightly different on each operating system, so they are provided separately below.
 
-### Mac OS
+#### Mac OS
 
 1. Open a terminal.
 2. Enter the following at the terminal prompt:
@@ -62,11 +62,11 @@ The command line is slightly different on each operating system, so they are pro
 ```
 3. The log file is `/Users/<your name>/trilliumshowfx.log`.
 
-### Windows 11
+#### Windows 11
 
 To be added.
 
-### Linux
+#### Linux
 
 To be added.
 

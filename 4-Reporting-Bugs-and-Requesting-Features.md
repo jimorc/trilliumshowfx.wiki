@@ -56,9 +56,9 @@ The command line is slightly different on each operating system, so they are pro
 #### Mac OS
 
 1. Open a terminal.
-2. Enter the following at the terminal prompt:
+2. Enter the following at the terminal prompt
 ```zsh
-/Applications/trilliumshowfx.app/Content/MacOS/trilliumshowfx 2>&1 > ~/trilliumshowfx.log
+/Applications/trilliumshowfx.app/Contents/MacOS/trilliumshowfx 2>&1 > ~/trilliumshowfx.log
 ```
 3. The log file is `/Users/<your name>/trilliumshowfx.log`.
 

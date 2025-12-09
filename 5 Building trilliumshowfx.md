@@ -35,7 +35,7 @@ a Mac OS version prior to 26, you are on your own.
 
 The following tools are required:
 
-* XCode. This is available in the Mac App Store.
+* XCode Command Line Tools. This is available in the Mac App Store.
 
 #### Java JDK
 

@@ -72,6 +72,15 @@ There are probably some others as well.
 
 If you encounter an error message for any of these conditions or others that make no sense
 to you, please report them as outlined in 
-[Reporting a Bug](4-Reporting-Bugs-and-Requesting-Features.md)
+[Reporting a Bug](4-Reporting-Bugs-and-Requesting-Features.md).
 
-To be added.
+Include the log file in your bug report. How to generate a log file is described towards the
+botton of the Reporting a Bug section on the page referenced in the previous paragraph.
+
+## Program Aborts
+
+Report this as a bug as outlined in
+[Reporting a Bug](4-Reporting-Bugs-and-Requesting-Features.md). Include the log file.
+This means that you should restart `trilliumsghwofx` from the terminal and repeat the
+steps required to get the program to abort. Please include the smallest CSV file that
+will still cause the program to abort.

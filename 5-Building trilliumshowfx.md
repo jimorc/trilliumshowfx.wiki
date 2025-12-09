@@ -154,13 +154,22 @@ your Java version.
 ## Building trilliumshowfx
 
 You can use any IDE that supports Java and Maven. Once you have made source code changes and
-tested them within your IDE, run the following at the terminal prompt:
+tested them within your IDE, run the following at the terminal prompt, based on operating
+system:
 
-```bash
+### Mac OS
+
+```zsh
 mvn clean
 mvn package
-mvn jpackage:jpackage
+mvn jpackage:jpackage@mac
 ```
+
+### Windows 11
+
+To be added
+
+### Linux
 
 To be added: an additonal step is required on Linux to build the Flatpak file.
 

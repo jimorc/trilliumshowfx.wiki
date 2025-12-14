@@ -28,6 +28,31 @@ the first time you start `trilliumshowfx.app`.
 
 To uninstall `trilliumshowfx.app, just delete it from the desktop.
 
-### Windows
+## Windows
 
-Execute the downloaded file.
+Just before the download completes, the following dialog is displayed:
+
+![Trust trilliumshowfx](images/wintrustdialog.png)
+
+Click on *Show more*. This changes the display to:
+
+![Show more](images/winshowmore.png)
+
+Click on the 3 dots at the top right of the trilliumshowfx entry to open the
+context menu. Click on the *Keep* menu item. This displays:
+
+![Make sure you trust](images/makesureyou%20trust.png)
+
+Click on the 3 dots on the right of the *Delete* button. Click on the
+*Keep anyway* menu item. The download will complete.
+
+Open the downloaded file to start the installer. When complete,
+`trilliumshowfx` is installed as a new application.
+
+### Uninstalling the program
+
+`trilliumshowfx.exe` may be uninstalled the same way as you uninstall any other
+Windows program.
+
+## Linux
+To be added.

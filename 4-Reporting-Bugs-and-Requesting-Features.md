@@ -60,11 +60,16 @@ The command line is slightly different on each operating system, so they are pro
 ```zsh
 /Applications/trilliumshowfx.app/Contents/MacOS/trilliumshowfx 2>&1 > ~/trilliumshowfx.log
 ```
-3. The log file is `/Users/<your name>/trilliumshowfx.log`.
 
 #### Windows 11
 
-To be added.
+1. Open a command prompt.
+2. Enter the following:
+```cmd
+"C:\\Program Files\trilliumshowfx\trilliumshowfx.exe" 2>&1 > C:\Users\<your-user-name>\trilliumshowfx.log
+```
+
+Replace &lt;your-user-name&gt; with your Windows user name.
 
 #### Linux
 

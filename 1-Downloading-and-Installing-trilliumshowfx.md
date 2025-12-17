@@ -55,4 +55,10 @@ Open the downloaded file to start the installer. When complete,
 Windows program.
 
 ## Linux
-To be added.
+
+At the moment, there is only a DEB file available. I will generate an RPM file if there
+is a request.
+
+Download the trilliumshowfx-v1.0.0_amd.deb file and open it. On Gnome and Gnome_based
+desktop environments (e.g. Cinnamon), a menu item is placed under the *Other* menu group.
+In all desktop enviroments, it should be available under All Applications.

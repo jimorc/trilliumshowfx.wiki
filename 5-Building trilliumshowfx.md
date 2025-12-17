@@ -44,18 +44,23 @@ XCode for Mac OS 26 (Tahoe) includes JDK 25, so no action should be required on 
 check, enter the following at a terminal prompt:
 
 ```zsh
+javac --version
 java --version
 ```
 
 This should return something similar to:
 
 ```
-javs 25.0,.1 2025-10-21 LTS
+javac 25.0.1
+java 25.0.1 2025-10-21 LTS
 Java(TM) SE Runtime Environment (build 25.0.1+8-LTS-27)
 Java HotSpot(TM) 64-Bit Server VM (build 25.0.1+8-LTS-27, mixed mode, sharing)
 ```
 
-The version and data information may vary slightly from this. If it reports OpenJDK, you may
+If the *javac* version is not reported, then the Java JDK has not been installed.
+
+The version and data information for *java* may vary slightly from this. If it reports
+OpenJDK, you may
 run into problems depending on how the OpenJDK was built. If you installed OpenJDK via
 Homebrew, either directly, or as part of another Homebrew package, you will have problems
 with the `trilliumshowfx` DMG file. Solving this is left to you.
@@ -121,7 +126,7 @@ To determine if you have a Java JDK installed, enter the following at a command 
 PowerShell terminal:
 
 ```cmd
-java --version
+javac --version
 ```
 
 The response should be similar to:
@@ -213,6 +218,8 @@ changing `6.0.2` to the version of the `wix-cli` that you downloaded.
 
 ### Debian-based distros
 
+#### Build Tools
+
 Just enter the following at a terminal prompt:
 
 ```bash
@@ -223,18 +230,12 @@ sudo apt install build-essential openjdk-25-jdk maven git
 Once that is complete, enter the following to ensure that the tools have been installed:
 
 ```bash
-java --version
+javac --version
 maven --version
 git --version
 ```
 
 Make sure that the version reported by `java --version` is at least 25.
-
-#### JavaFX
-
-The JavaFX SDK is available from the 
-[JavaFX download page](https://gluonhq.com/products/javafx/). 
-Be sure to download the *SDK* and not the *jmods*.
 
 #### JavaFX
 
@@ -252,6 +253,9 @@ system:
 ### Mac OS
 
 ```zsh
+cd <your-java-projects-directory>
+git clone https://github.com/jimorc/trilliumshowfx.git
+cd trilliumshowfx
 mvn clean
 mvn package
 mvn jpackage:jpackage@mac
@@ -259,18 +263,8 @@ mvn jpackage:jpackage@mac
 
 ### Windows 11
 
-If this is the first time that you are building Java apps on your Windows system, you will
-need to enter the following at a command prompt:
-
 ```cmd
-cd ~
-mkdir &lt;your-java-projects-directory&gt
-```
-
-Use `java` or `Projects` or similar for &lt;your-java-projects-directory&gt;
-
-```cmd
-cd &lt;your-java-projects-directory&gt;
+cd <your-java-projects-directory>
 git clone https://github.com/jimorc/trilliumshowfx.git
 cd trilliumshowfx
 mvn clean
@@ -280,12 +274,14 @@ mvn jpackage:jpackage@win
 
 ### Linux
 
-To be added: an additonal step is required on Linux to build the Flatpak file.
-
-This set of commands deletes all previous build artifacts, compiles the source code and builds
-jar files, and finally, creates an installer (DMG for Mac OS, MSI for Windows, and Flatpak for
-Linux). On Mac OS, only the DMG installer is created, on Windows, only the MSI installer is
-created, and on Linux, only the Flatpak installer is created.
+```bash
+cd <your-java-projects-directory>
+git clone https://github.com/jimorc/trilliumshowfx.git
+cd trilliumshowfx
+mvn clean
+mvn package
+mvn jpackage:jpackage@deb
+```
 
 ## Pull Requests
 

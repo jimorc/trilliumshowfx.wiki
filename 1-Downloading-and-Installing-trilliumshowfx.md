@@ -7,6 +7,7 @@ Click on the latest version (e.g. v1.0.0), then download the installer that is a
 for your operating system:
 * dmg file for Mac OS on Apple Silicon.
 * msi file for Windows 11 on Intel or AMD processors.
+* deb file amd64-based for Debian-based Linux distros.
 
 ## Mac OS
 
@@ -57,7 +58,7 @@ Windows program.
 ## Linux
 
 At the moment, there is only a DEB file available. I will generate an RPM file if there
-is a request.
+is a request. I can also generate arm DEB and RPM files if requested.
 
 Download the trilliumshowfx-v1.0.0_amd.deb file and open it. On Gnome and Gnome_based
 desktop environments (e.g. Cinnamon), a menu item is placed under the *Other* menu group.
